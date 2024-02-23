@@ -1,0 +1,13 @@
+
+![output_0_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/361a8d38-10ff-4f1a-9047-3f03ddde81a9)
+![output_9_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/70ca05e6-0943-404b-bfc1-6b4914707d59)
+![output_10_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/41b5386f-c597-4550-a598-48b0d32684cd)
+![output_11_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/f9bcc125-9155-4b51-8e0e-dbbe00b9024f)
+![output_17_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/a8299b17-e3d6-41a2-9354-a2d6aea47210)
+![output_18_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/e6687f47-d3a1-497e-9deb-17d9a529bf6a)
+![output_19_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/48772acc-9cbc-48c4-bf6b-eb9a1a30ee74)
+![output_25_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/d2619804-90ff-412a-8c88-267a1277cc35)
+![output_26_1](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/339708b1-59bc-4111-abcf-638e87c6487e)
+![output_28_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/03e0f2f2-e5bc-4e0d-853d-e610f12a430d)
+![output_29_0](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/assets/47373280/2abe5506-84c6-41ed-a758-26fe13fa1fb5)
+[ANALYSIS NEW PAPER RELOADED  RURAL VS NONRURAL  February 2024.md](https://github.com/DrGMC1/Urban-Rural_Hospital_Security/files/14387405/ANALYSIS.NEW.PAPER.RELOADED.RURAL.VS.NONRURAL.February.2024.md)
